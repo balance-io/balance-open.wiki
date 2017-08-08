@@ -34,6 +34,16 @@ It's important to distinguish the difference between these two actions:
 - Balance makes an API request to the Institution (e.g. Coinbase) to transfer ETH to the address SS provided
 - Once received and confirmed SS then send BTC to the users wallet
 
+## What About [GBP, USD, EUR, etc] to [ETC, BTC, LTC, etc]
+
+SS is only crypto to crypto.
+
+I'm still doing research about how is the best way we can handle this.
+
+### Notes
+
+Coinbase has an [API](https://developers.coinbase.com/api/v2#buy-resource) that would allow the user to exchange GBP in their Coinbase GBP account into any of their Coinbase crypto wallets
+
 ## Revenue
 
 SS has an affiliate program:
@@ -43,4 +53,3 @@ SS has an affiliate program:
 > For example, if during the entire month your integration provides 25 BTC worth of volume, we would send you .0625 BTC for your payout. (25 x .0025= .0625 BTC).
 
 To become an affiliate you firstly need to be approved by SS. Contact them [here](https://shapeshift.zendesk.com/hc/en-us/requests/new?ticket_form_id=71830)
-
