@@ -53,3 +53,12 @@ SS has an affiliate program:
 > For example, if during the entire month your integration provides 25 BTC worth of volume, we would send you .0625 BTC for your payout. (25 x .0025= .0625 BTC).
 
 To become an affiliate you firstly need to be approved by SS. Contact them [here](https://shapeshift.zendesk.com/hc/en-us/requests/new?ticket_form_id=71830)
+
+## Alternatives
+
+### [Changelly](https://changelly.com)
+
+In terms of revenue, they offer the same as SS 0.25% of the total amount exchanged.
+
+However, where they differ is that they support USD and EUR to Crypto.
+
