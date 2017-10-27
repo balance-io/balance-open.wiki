@@ -1,6 +1,6 @@
 Welcome to the balance-open wiki!
 
-Link sites documentation:
+Add account on app documentation:
 - Kranen 
 - Bitfinex
 - Poloniex
