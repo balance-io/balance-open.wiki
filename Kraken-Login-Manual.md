@@ -1,4 +1,4 @@
-1. create an account on [Kraken](https://www.kraken.com/)
+1. Create an account on [Kraken](https://www.kraken.com/)
 2. Log in
 3. go to `Settings` -> `API` 
 4. Tap Into `Generate Key`
