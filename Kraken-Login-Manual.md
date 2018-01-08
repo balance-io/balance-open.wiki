@@ -1,6 +1,6 @@
 1. Create an account on [Kraken](https://www.kraken.com/)
 2. Log in
-3. go to `Settings` -> `API` 
+3. Go to `Settings` -> `API` 
 4. Tap Into `Generate Key`
 5. Give a name
 6. Mark `Query funds` (we don't yet allow other actions, you may want to mark others in the future)
