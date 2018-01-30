@@ -5,4 +5,4 @@ Add account on app documentation:
 - [Bitfinex](https://github.com/balancemymoney/balance-open/wiki/Bitfinex-Guide)
 - [Poloniex](https://github.com/balancemymoney/balance-open/wiki/Poloniex-Guide)
 - [Gdax](https://github.com/balancemymoney/balance-open/wiki/Gdax-Manual)
-- [Bittrex]()
+- [Bittrex](https://github.com/balancemymoney/balance-open/wiki/Bittrex-Guide)
